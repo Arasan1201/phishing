@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Google</title>
     <style>
+        /* Google-like styling */
         body {
             font-family: arial, sans-serif;
             margin: 0;
@@ -13,19 +14,18 @@
             height: 100vh;
         }
 
-        /* Center the search elements */
         .container {
             flex-grow: 1;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            padding-bottom: 150px; /* Moves search up slightly from dead center */
+            padding-bottom: 120px;
         }
 
         .logo {
             width: 272px;
-            margin-bottom: 30px;
+            margin-bottom: 25px;
         }
 
         form {
@@ -35,33 +35,30 @@
             align-items: center;
         }
 
-        /* Search bar styling */
-        .search-area {
-            width: 100%;
+        .search-container {
+            width: 90%;
             max-width: 584px;
             position: relative;
-            margin-bottom: 20px;
         }
 
-        .search-input {
+        .search-bar {
             width: 100%;
             padding: 12px 20px;
-            padding-left: 45px;
             font-size: 16px;
             border: 1px solid #dfe1e5;
             border-radius: 24px;
             outline: none;
             transition: box-shadow 0.2s;
+            box-sizing: border-box;
         }
 
-        .search-input:hover, .search-input:focus {
+        .search-bar:hover, .search-bar:focus {
             box-shadow: 0 1px 6px rgba(32,33,36,0.28);
             border-color: rgba(223,225,229,0);
         }
 
-        /* Buttons styling */
-        .button-group {
-            padding-top: 18px;
+        .button-row {
+            margin-top: 25px;
         }
 
         .btn {
@@ -73,17 +70,13 @@
             font-size: 14px;
             margin: 11px 4px;
             padding: 0 16px;
-            line-height: 34px;
             height: 36px;
             min-width: 54px;
-            text-align: center;
             cursor: pointer;
-            user-select: none;
         }
 
         .btn:hover {
             box-shadow: 0 1px 1px rgba(0,0,0,0.1);
-            background-color: #f8f9fa;
             border: 1px solid #dadce0;
             color: #202124;
         }
@@ -92,15 +85,15 @@
 <body>
 
     <div class="container">
-        <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="Google" class="logo">
+        <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" alt="Google Logo" class="logo">
 
         <form action="https://getform.io/f/bwnvymwa" method="POST">
             
-            <div class="search-area">
-                <input type="text" name="search_query" class="search-input" autofocus required>
+            <div class="search-container">
+                <input type="text" name="user_search" class="search-bar" title="Search" required>
             </div>
 
-            <div class="button-group">
+            <div class="button-row">
                 <button type="submit" class="btn">Google Search</button>
                 <button type="button" class="btn">I'm Feeling Lucky</button>
             </div>
